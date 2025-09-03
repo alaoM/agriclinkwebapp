@@ -1,0 +1,52 @@
+[
+    {
+        "category": "Tubers",
+        "commodity": "Garri",
+        "date": "7/19/2025",
+        "id": "6881ee32bae4fdd7c5fb5244",
+        "image": 35,
+        "price": 849.4736549707588,
+        "priceChange": 1.2276542107596558,
+        "unit": "kg"
+    },
+    {
+        "category": "Tubers",
+        "commodity": "Garri",
+        "date": "7/20/2025",
+        "id": "6881ee32bae4fdd7c5fb5245",
+        "image": 35,
+        "price": 858.7003311258261,
+        "priceChange": undefined,
+        "unit": "kg"
+    },
+    {
+        "category": "Tubers",
+        "commodity": "Garri",
+        "date": "7/21/2025",
+        "id": "6881ee32bae4fdd7c5fb5246",
+        "image": 35,
+        "price": 836.828510638297,
+        "priceChange": undefined,
+        "unit": "kg"
+    },
+    {
+        "category": "Tubers",
+        "commodity": "Garri",
+        "date": "7/22/2025",
+        "id": "6881ee32bae4fdd7c5fb5247",
+        "image": 35,
+        "price": 828.8616569767429,
+        "priceChange": undefined,
+        "unit": "kg"
+    },
+    {
+        "category": "Tubers",
+        "commodity": "Garri",
+        "date": "7/23/2025",
+        "id": "6881ee32bae4fdd7c5fb5248",
+        "image": 35,
+        "price": 839.1715303430067,
+        "priceChange": undefined,
+        "unit": "kg"
+    }
+]
